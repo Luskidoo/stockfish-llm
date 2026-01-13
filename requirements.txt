@@ -1,0 +1,9 @@
+python-chess==1.999
+berserk>=0.11.0
+torch
+unsloth
+fastapi
+uvicorn
+python-dotenv
+openai
+anthropic
